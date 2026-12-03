@@ -44,11 +44,14 @@ static int worker(void *data) {
 
 `thpool.h` brief API overview:
 
-| API Call | Description |
-|----------|-------------|
+| Data Types| Description |
+|-----------|-------------|
 | `thfunc_t` | Function pointer used by each job. |
 | `struct thjob_s` | Definition of job structure. |
 | `struct thpool_s` | Definition of Thread Pool structure. |
+
+| API Call | Description |
+|----------|-------------|
 | `thp_create(struct thpool_s *, const size_t);` | Prepare new Thread Pool object, allocating n-number of threads. |
 | `thp_delete(struct thpool_s *);` | Release Thread Pool's resources, leftover jobs, join threads. |
 | `thp_queue(struct thpool_s *, void *, thfunc_t);` | Push new job into the Thread Pool's job queue. `data` may be null. |
