@@ -1,4 +1,8 @@
+<div align="center">
+
 # thpool.h : single-header library for handling multiple thread jobs in C11
+
+</div>
 
 `thpool.h` is a single-header C11 library, using standard `<threads.h>` and `<stdatomic.h>` libraries, for handling [Thread Pools](https://en.wikipedia.org/wiki/Thread_pool).
 
